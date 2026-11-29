@@ -10,6 +10,7 @@ from pathlib import Path
 from urllib.error import URLError
 from urllib.request import urlopen
 
+from Adaptive_Gaze.modules.module2_calibration import extract_eye_features
 import cv2
 import mediapipe as mp
 import numpy as np
@@ -133,6 +134,8 @@ def main() -> None:
 
                 if results.face_landmarks:
                     for landmarks in results.face_landmarks:
+                        features = extract_eye_features(landmarks)
+                        print("Eye Features:", features)
                         draw_connections(
                             frame,
                             landmarks,
