@@ -1,0 +1,12 @@
+A: (
+    gaze_x : 225
+    gaze_y : 200
+    )
+B: (
+    gaze_x : 525
+    gaze_y : 200
+    )
+C: (
+    gaze_x : 375
+    gaze_y : 400
+    )
